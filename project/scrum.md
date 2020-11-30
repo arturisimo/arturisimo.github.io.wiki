@@ -1,5 +1,7 @@
 # Scrum
 
+Scrum es un framework dentro del cual se desarrollan productos complejos en entornos complejos.
+
 
 **Principios del manifiesto agil**
 
