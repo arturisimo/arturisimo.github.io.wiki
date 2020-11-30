@@ -1,5 +1,5 @@
 * [[Javascript|js]]
-> [[Modularidad|js/js-modular.md]]
+> [[Modularidad|js/js-modular]]
 
 * [[HTML|html]]
-> [[XML|html/xml.md]]
+> [[XML|html/xml]]
