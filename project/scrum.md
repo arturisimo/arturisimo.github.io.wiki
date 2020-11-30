@@ -25,12 +25,17 @@
 *    Scrum master: responsable de apoyar al equipo de desarrollo, eliminar las barreras organizativas y mantener la consistencia del proyecto ágil. También se denomina project facilitator.
 
 
+[[https://raw.githubusercontent.com/wiki/arturisimo/arturisimo.github.io/img/scrum1.png|alt=roles]]
+
+
 **Artifacts**
 
 
 *    Product backlog: lista total de los requisitos que están en el alcance del proyecto ordenado por el product owner según la prioridad. En el momento que se tenga el primer requisito, se debe tener un backlog del producto. El product backlog se reprioriza al comienzo de cada sprint.
 *    Sprint backlog: objetivo, historias de usuario y tareas asociadas con el sprint actual. Cada persona elige sus tareas (el trabajo no se asigna), se estima diariamente el trabajo restante. Cualquier miembro del equipo puede añadir, borrar o cambiar el sprint backlog.
 *   Burndown
+
+[[https://raw.githubusercontent.com/wiki/arturisimo/arturisimo.github.io/img/burndown.png|alt=burndown]]
 
 **Reuniones**
 
@@ -40,5 +45,5 @@
 *   Sprint retrospective: reunión al final de cada sprint, donde el equipo analiza qué fue bien, qué debe cambiar y cómo realizar los cambios. Dura unos 15 o 30 minutos. Todo el equipo participa, discutiendo qué le gustaría comenzar a hacer, dejar de hacer o seguir haciendo.
 
 
-[[https://raw.githubusercontent.com/wiki/arturisimo/arturisimo.github.io/img/burdown.png|alt=Reuniones]]
+[[https://raw.githubusercontent.com/wiki/arturisimo/arturisimo.github.io/img/reuniones.png|alt=Reuniones]]
 
