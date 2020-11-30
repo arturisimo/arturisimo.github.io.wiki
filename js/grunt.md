@@ -11,27 +11,27 @@ Mediante el archivo Gruntfile.js, indicamos las tareas que queremos automatizar 
 
 El archivo **>grunt.file** define qué tareas se ejecutan. El esquema seria:
 	
-		module.exports = function(grunt) {
-			grunt.initConfig({
-				propiedadExterna: ...,
-				tarea: {
+	module.exports = function(grunt) {
+		grunt.initConfig({
+			propiedadExterna: ...,
+			tarea: {
+				options: {
+					// opciones especificas de tarea que sobreescribirán las por defecto.
+				},
+				destino: {
 					options: {
-						// opciones especificas de tarea que sobreescribirán las por defecto.
+						// opciones especificas de destino que sobreescribirán las de la tarea.
 					},
-					destino: {
-						options: {
-							// opciones especificas de destino que sobreescribirán las de la tarea.
-						},
-						propiedad1: ...,
-						propiedad2: ...
-					}
+					propiedad1: ...,
+					propiedad2: ...
 				}
-			});
-			
-			//descarga de los pluggins
-			grunt.loadNpmTasks('...');
-			grunt.registerTask('default', ['tarea']);
-		}
+			}
+		});
+		
+		//descarga de los pluggins
+		grunt.loadNpmTasks('...');
+		grunt.registerTask('default', ['tarea']);
+	}
 
 	
 un ejemplo

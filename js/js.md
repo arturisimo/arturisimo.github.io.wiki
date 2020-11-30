@@ -219,7 +219,7 @@ También llamados frameworks facilitan el desarrollo de las RIA, implementan uti
 *	Ext JS Originalmente construida como una extensión de YUI  puede usarse como extensión jQuery y Prototype, dispone de widgets con distintas funcionalidades
 *	Dojo provee de un sistema de paquetes para facilitar el desarrollo modular, es conocido como "la navaja suiza del ejército de las bibliotecas Javascript". 
 
-####Bibliografía
+#### Bibliografía
 
 *	w3schools: http://www.w3schools.com/js/default.asp
 *	Introducción a AJAX: http://librosweb.es/ajax/

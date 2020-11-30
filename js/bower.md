@@ -49,8 +49,7 @@ y con el comando **install** se descargan
 	
 ## Bibliografia
 	 
-	 <a href="http://bower.io/" target="_blank">http://bower.io/</a></li>
-		<li> <a href="https://carlosazaustre.es/blog/manejando-librerias-javascript-con-bower/" target="_blank">https://carlosazaustre.es/blog/manejando-librerias-javascript-con-bower/</a></li>
-	</ul>
+* http://bower.io/
+* https://carlosazaustre.es/blog/manejando-librerias-javascript-con-bower
 	
 	

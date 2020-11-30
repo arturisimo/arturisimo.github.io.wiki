@@ -1,30 +1,24 @@
-##Cronología
+## Cronología
 
 Hacia 1950
 
-* Los primeros ordenadores funcionaban con válvulas parecidas a
-bombillas y su uso estaba dedicado exclusivamente a los ámbitos científico y
-militar.
+* Los primeros ordenadores funcionaban con válvulas parecidas a bombillas y su uso estaba dedicado exclusivamente a los ámbitos científico y militar.
 
 1965
 
-* La informática traspasa la frontera de la investigación para entrar progresivamente en el ámbito
-de los negocios. Se programaba con tarjetas perforadas que el ordenador leía. Más
-tarde llegaron los denominados terminales, con una pantalla y un teclado por
-cada puesto de trabajo, que estaban conectados a un ordenador central llama-
-do **mainframe**.
+* La informática traspasa la frontera de la investigación para entrar progresivamente en el ámbito de los negocios. Se programaba con tarjetas perforadas que el ordenador leía. Más tarde llegaron los denominados terminales, con una pantalla y un teclado por cada puesto de trabajo, que estaban conectados a un ordenador central llamado **mainframe**.
 
 1978
   
 * Aparecen los primeros **PC Personal computer** con potencial real de comunicarse vía **módem** a servicios vía telefónica.
 
 1979
+
  * Comienza la red de **newsgroups** basados en una arquitectura cliente-servidor
 
 1981
   
-* Se conectan más de 200 computadoras del CSNET, Computer Science NET, Red de Ciencias de la Computación y se suma BITNET (Because It's Time NETwork" como red cooperativa en la Ciudad Universitaria de Nueva York), otra red que incluye la transferencia de archivos por e-mail, en vez por el protocolo **FTP (Files Transmission Protocol)**, Protocolo de Transmisión de Archivos creado por ARPA.
-Se crea el protocolo “definitivo” TCP/IP (RFC 801).
+* Se conectan más de 200 computadoras del CSNET, Computer Science NET, Red de Ciencias de la Computación y se suma BITNET (Because It's Time NETwork" como red cooperativa en la Ciudad Universitaria de Nueva York), otra red que incluye la transferencia de archivos por e-mail, en vez por el protocolo **FTP (Files Transmission Protocol)**, Protocolo de Transmisión de Archivos creado por ARPA. Se crea el protocolo “definitivo” TCP/IP (RFC 801).
 * En Berkeley se incorpora el protocolo TCP/IP en el sistema operativo UNIX.
 
 1982
@@ -33,16 +27,16 @@ Se crea el protocolo “definitivo” TCP/IP (RFC 801).
 
 1983
 
-En enero, ARPANET hace del TCP/IP su estándar y el DOD, Departamento de Defensa, decide partir DARPANET en dos: una ARPANET pública y una MILNET o Red Militar clasificada.
+* En enero, ARPANET hace del TCP/IP su estándar y el DOD, Departamento de Defensa, decide partir DARPANET en dos: una ARPANET pública y una MILNET o Red Militar clasificada.
 Al incrementarse la cantidad de nodos y al complicarse los rotulados de los nodos y hosts (servidores), Jon Postel y Paul Mockapetris de USC/ISI y Craig Partridge de BBN desarrollan el Sistema de Nombres de Dominio (**Domain Name System DNS**), recomendando el uso del sistema de direccionamiento actual user@host.domain.
 
 1984
   
-Se introduce el Sistema de Nombres de Dominio DNS en Internet con los nuevos dominios gov, .mil, .edu, .org, .net y .com. El dominio denominado .int, para identificar entidades internacionales, no se usa en ese momento. Se pone en marcha el código de dos letras para identificar a los países.
-La NSF propone establecer el libre acceso a los supercomputadores de la red para toda la Comunidad Científica Americana.
-Se introduce el Sistema de Nombres de Dominio (Domain Name System (DNS).
-El número de hosts (servidores) supera la cifra de 1.000
-Se introduce la moderación en los grupos de noticias USENET (mod.*)
+* Se introduce el Sistema de Nombres de Dominio DNS en Internet con los nuevos dominios gov, .mil, .edu, .org, .net y .com. El dominio denominado .int, para identificar entidades internacionales, no se usa en ese momento. Se pone en marcha el código de dos letras para identificar a los países.
+* La NSF propone establecer el libre acceso a los supercomputadores de la red para toda la Comunidad Científica Americana.
+* Se introduce el Sistema de Nombres de Dominio **Domain Name System DNS**
+* El número de hosts (servidores) supera la cifra de 1.000
+* Se introduce la moderación en los grupos de noticias USENET (mod.*)
 
 1985
   
@@ -50,37 +44,35 @@ Se introduce la moderación en los grupos de noticias USENET (mod.*)
 
 1986
   
-El protocolo TCP/IP está disponible tanto en estaciones de trabajo (workstations) como en PCs.
-Ethernet es universalmente aceptado y se convierte en uno de los motores de la expansión de Internet. 
-Se crea NSFNET (backbone velocidad de 56Kbps)
-NSF establece  5 centros de supercomputación.
-Existen 5.000 hosts (servidores) y 241 grupos de noticias.
+* El protocolo TCP/IP está disponible tanto en estaciones de trabajo (workstations) como en PCs.
+* Ethernet es universalmente aceptado y se convierte en uno de los motores de la expansión de Internet. 
+* Se crea NSFNET (backbone velocidad de 56Kbps)
+* NSF establece  5 centros de supercomputación.
+* Existen 5.000 hosts (servidores) y 241 grupos de noticias.
 
 1987
   
-
-La NSF comienza a implementar su “backbone” de alta velocidad T1 conectando los centros de supercomputación. La idea es tan exitosa que ya se comienza a pensar en instrumentar una versión T3.
-
-El número de hosts sobrepasa los 8.000 y ya existen unos 1.000 RFC’s.
-Se comienza a pensar en un protocolo para administrar a los “routers”. 
+* La NSF comienza a implementar su “backbone” de alta velocidad T1 conectando los centros de supercomputación. La idea es tan exitosa que ya se comienza a pensar en instrumentar una versión T3.
+*  El número de hosts sobrepasa los 8.000 y ya existen unos 1.000 RFC’s.
+* Se comienza a pensar en un protocolo para administrar a los “routers”. 
 
 1988
-  Primer virus: el “gusano” Morris afecta a 6.000 de las 60.000 computadoras de la red. Se crea un comité de emergencia: Computer Emergency Response Team (CERT), Grupo de Emergencias de Computadoras, administrado por la Universidad Mellon para hacer frente a esos problemas. Se desarrolla Internet Relay Chat (IRC).
+
+* Primer virus: el “gusano” Morris afecta a 6.000 de las 60.000 computadoras de la red. Se crea un comité de emergencia: Computer Emergency Response Team (CERT), Grupo de Emergencias de Computadoras, administrado por la Universidad * Mellon para hacer frente a esos problemas. Se desarrolla Internet Relay Chat (IRC).
 
 1989
   
-* El número de hosts (servidores) se incrementa de 80.000 en enero a 130.000 en julio y a 160.000 en noviembre. Comienza la explosión del fenómeno Internet. 
-Australia, Alemania, Israel, Italia, Japón, Méjico, Holanda, Nueva Zelanda y Reino Unido se unen a Internet.
-La velocidad crece: NSFNET va a T3 (45Mbps). En las **LAN (Local Area Networks)** Redes Locales, se opera a 100Mbps.
-Las compañías telefónicas comienzan a trabajar en sus propias WAN (Wide Area Networks), Redes Extendidas, con tecnología de paquetes a velocidades mucho mayores.
+* El número de hosts (servidores) se incrementa de 80.000 en enero a 130.000 en julio y a 160.000 en noviembre. Comienza la explosión del fenómeno Internet. Australia, Alemania, Israel, Italia, Japón, Méjico, Holanda, Nueva Zelanda y Reino Unido se unen a Internet.
+* La velocidad crece: NSFNET va a T3 (45Mbps). En las **LAN (Local Area Networks)** Redes Locales, se opera a 100Mbps.
+* Las compañías telefónicas comienzan a trabajar en sus propias WAN (Wide Area Networks), Redes Extendidas, con tecnología de paquetes a velocidades mucho mayores.
 *    Tim Bernes-Lee científico del **CERN** crea la **WWW World Wide Web** uniendo el lenguaje **HTML** y el protocolo **HTTP**.
 
 1990
   
-ARPANET se cierra formalmente. En 20 años la red ha crecido de 4 a 300.000 hosts. Se unen Argentina, Austria, Bélgica, Brasil, Chile, Grecia, India, Irlanda, Corea del Sur, España y Suiza.
-Aparecen diferentes recursos Internet como ARCHIE, Gopher y WAIS. En los Gophers de las universidades se concentra el conocimiento humano y aparecen en Internet instituciones tales como la Biblioteca del Congreso de los Estados Unido o Dow Jones.
-Aparecen nuevos virus.
-Ya hay 100 grupos de noticias.
+* ARPANET se cierra formalmente. En 20 años la red ha crecido de 4 a 300.000 hosts. Se unen Argentina, Austria, Bélgica, Brasil, Chile, Grecia, India, Irlanda, Corea del Sur, España y Suiza.
+* Aparecen diferentes recursos Internet como ARCHIE, Gopher y WAIS. En los Gophers de las universidades se concentra el conocimiento humano y aparecen en Internet instituciones tales como la Biblioteca del Congreso de los Estados Unido o Dow Jones.
+* Aparecen nuevos virus.
+* Ya hay 100 grupos de noticias.
 
 
 1992
@@ -200,7 +192,7 @@ Se ofrecen servicios de computación y almacenamiento, de tal manera que podamos
 tarifa fija por hora sin ningún tipo de compromiso, mientras que las instancias llamadas "reservadas" ofrecen la posibilidad de abonar una tarifa de entrada y, a cambio, obtener un descuento por cada hora que se use.
 
 
-** Plataforma como servicio (PaaS5)**
+**Plataforma como servicio (PaaSS)**
 
 En la plataforma como servicio el proveedor ofrece algo más que la infraestructura, pues incluye todo lo necesario para construir nuevas aplicaciones y servicios, lo que facilita el ciclo completo de construcción y puesta en funcionamiento de las aplicaciones.
 
@@ -211,7 +203,7 @@ Este nivel está muy orientado a los equipos de desarrollo, a los que les permit
 Hay varios ejemplos de plataforma como servicio, entre los que figura AZURE de Microsoft, pero el más popular y a vuestro alcance es probablemente Google App Engine, que ofrece servicios para crear aplicaciones dentro de toda la infraestructura de Google. La idea es que no se necesita ningún servidor, sencillamente se trata de cargar la aplicación en el espacio de Google App Engine para que sea accesible a vuestros usuarios o clientes, que así pueden acceder desde vuestro propio dominio. Google App Engine admite aplicaciones escritas en varios lenguajes de programación, como Python, Java, Javascript o Ruby. También sigue un modelo de pago por lo que se usa.
 
 
-** Software como servicio (SaaS)**
+**Software como servicio (SaaS)**
 
 Al usuario le basta un navegador o una pequeña aplicación (como una App de un dispositivo móvil) para acceder y utilizar el servicio.
 
