@@ -1,5 +1,5 @@
 * Javascript
-1  [[Javascript|js]]
+1. [[Javascript|js]]
 2. [[Modularidad|js-modular]]
 3. [[Bower|bower]]
 4. [[Grunt|grunt]]
@@ -19,3 +19,5 @@
 2. [[Big data|big_data]]
 3. [[Business Inteligence|business_inteligence]]
 4. [[SQL|sql]]
+5. [[Oracle|oracle]]
+6. [[PL/SQL|plsql]]
